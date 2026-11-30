@@ -36,3 +36,4 @@ Add to your `mcp_config.json` (MCP tool `check_address`, param `address`, chains
 - Request Beta Token: https://guarddog.top/token
 - Agent Discovery (`llms.txt`): https://guarddog.top/llms.txt
 - A2A Agent Card: https://guarddog.top/.well-known/agent.json
+- Glama MCP Listing: [![GuardDog MCP server](https://glama.ai/mcp/servers/-/guarddog-mcp/badges/score.svg)](https://glama.ai/mcp/servers/-/guarddog-mcp)
