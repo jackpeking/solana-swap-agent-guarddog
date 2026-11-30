@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "guarddog": {
+      "command": "npx",
+      "args": ["-y", "guarddog-mcp"]
+    }
+  }
+}
